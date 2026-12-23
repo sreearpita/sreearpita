@@ -6,17 +6,17 @@ Joined GitHub **7** years ago.
 
 | All Time | Last Year | Top languages (last year) |
 |----------|-----------|---------------------------|
-| 📦 **28** public repos + **15** org repos tracked | 🔥 **500** commits | ![Dart](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23858585&message=Dart+46%25) |
-| 🔥 **534** commits | 📝 **0** issues | ![Java](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23b07219&message=Java+38%25) |
+| 📦 **28** public repos + **15** org repos tracked | 🔥 **501** commits | ![Dart](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23858585&message=Dart+46%25) |
+| 🔥 **535** commits | 📝 **0** issues | ![Java](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23b07219&message=Java+38%25) |
 | 📋 **0** issues | 🔀 **25** PRs | ![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript+6%25) |
-| 🔀 **26** PRs | $\color{Green}{\textsf{+132,415}}$ lines added | ![C++](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f34b7d&message=C%2B%2B+3%25) |
-| ⭐ **3** stars | $\color{Red}{\textsf{-47,045}}$ lines removed | ![CMake](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23858585&message=CMake+2%25) |
+| 🔀 **26** PRs | $\color{Green}{\textsf{+132,346}}$ lines added | ![C++](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f34b7d&message=C%2B%2B+3%25) |
+| ⭐ **3** stars | $\color{Red}{\textsf{-47,043}}$ lines removed | ![CMake](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23858585&message=CMake+2%25) |
 
 _Includes 1 public contribution repositories discovered from recent GitHub activity._
 
 ## 🚀 Most Active Projects (Last Year)
 
-- [sreearpita](https://github.com/sreearpita/sreearpita) - 197 commits, $\color{Green}{\textsf{+1,690}}$ / $\color{Red}{\textsf{-995}}$
+- [sreearpita](https://github.com/sreearpita/sreearpita) - 198 commits, $\color{Green}{\textsf{+1,695}}$ / $\color{Red}{\textsf{-1,000}}$
 - [nus-architecting-scalable-systems/swipe2eat-ui](https://github.com/nus-architecting-scalable-systems/swipe2eat-ui) - 110 commits, $\color{Green}{\textsf{+43,506}}$ / $\color{Red}{\textsf{-12,867}}$
 - [NUS-MTechSE-DMSS/swipe2eat-ui](https://github.com/NUS-MTechSE-DMSS/swipe2eat-ui) - 101 commits, $\color{Green}{\textsf{+42,184}}$ / $\color{Red}{\textsf{-9,129}}$
 - [sreearpita.github.io](https://github.com/sreearpita/sreearpita.github.io) - 19 commits, $\color{Green}{\textsf{+8,021}}$ / $\color{Red}{\textsf{-1,767}}$
@@ -26,6 +26,8 @@ _Includes 1 public contribution repositories discovered from recent GitHub activ
 - [NUS-MTechSE-DMSS/user-service](https://github.com/NUS-MTechSE-DMSS/user-service) - 10 commits, $\color{Green}{\textsf{+1,927}}$ / $\color{Red}{\textsf{-1,248}}$
 - [nus-cicd-workshop](https://github.com/sreearpita/nus-cicd-workshop) - 8 commits, $\color{Green}{\textsf{+1,016}}$ / $\color{Red}{\textsf{-36}}$
 - [ProjectA](https://github.com/sreearpita/ProjectA) - 3 commits, $\color{Green}{\textsf{+2}}$ / $\color{Red}{\textsf{-0}}$
+
+_Note: line totals are based on the most recent 500 commits from the last year to keep API usage conservative._
 
 ## 🤝 Connect with me
 
